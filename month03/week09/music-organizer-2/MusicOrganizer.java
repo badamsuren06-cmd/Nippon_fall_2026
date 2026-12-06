@@ -64,7 +64,15 @@ public class MusicOrganizer {
      * TODO: давталтаар хай; текстийг equals-ээр харьцуул.
      */
     public Song findSong(String title) {
-        return null;
+        if (title == null){
+            return null;
+        }
+        for (Song song : songs){
+            if (song != null && title.equals(song.getTitle())){
+                return song;
+            }
+        }
+        return null ;
     }
 
     /**
@@ -72,15 +80,35 @@ public class MusicOrganizer {
      * TODO: шинэ ArrayList үүсгэж, тохирох дуу бүрийг нэм.
      */
     public ArrayList<Song> getSongsByArtist(String artist) {
-        return new ArrayList<>();
+        ArrayList<Song> matchingSongs = new ArrayList<>();
+        if (artist == null) {
+            return matchingSongs;
+        }
+        for (Song song : songs) {
+            if (song != null && artist.equals(song.getArtist())) {
+                matchingSongs.add(song);
+            }
+        }
+        return matchingSongs;
     }
+
 
     /**
      * Хамгийн урт дуу; ижил урттай хэд байвал эхнийх; хоосон бол null.
      * TODO: эхний дуунаас эхлээд илүү урт дуу олдох бүрт соль.
      */
     public Song getLongestSong() {
-        return null;
+        Song longest = null;
+        
+        for(Song song : songs){
+        if (song == null){
+                continue;
+            }
+        if (longest == null || song.getSeconds() > longest.getSeconds()){
+            longest = song;
+        }
+        }
+        return longest;
     }
 
     /**
@@ -88,5 +116,21 @@ public class MusicOrganizer {
      * TODO: байрлал бүрт үлдсэн хэсгийн хамгийн богино дууг тавь.
      */
     public void sortByLength() {
+        for (int i = 0; i < songs.size() - 1; i++){
+            int minIndex = i;
+            for (int j = i + 1; j < songs.size(); j++){
+                Song current = songs.get(j);
+                Song shortest = songs.get(minIndex);
+                
+            if (current != null && (shortest == null || current.getSeconds() < shortest.getSeconds())){
+                minIndex = j;
+            }
+            }
+            if (minIndex != i){
+                Song temp = songs.get(i);
+                songs.set(i, songs.get(minIndex));
+                songs.set(minIndex, temp);
+            }
+        }
     }
 }
