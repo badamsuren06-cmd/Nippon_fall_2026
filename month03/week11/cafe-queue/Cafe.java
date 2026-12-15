@@ -31,7 +31,7 @@ public class Cafe {
         for (Customer c: line){
             total += c.getServiceMinutes();
         }
-        return 0;
+        return total;
         }
     
 
