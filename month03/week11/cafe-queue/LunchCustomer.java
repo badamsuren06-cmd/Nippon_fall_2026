@@ -7,6 +7,8 @@ public class LunchCustomer extends Customer {
     public LunchCustomer(String customerName) {
         super(customerName);
     }
+    
+
 
     /**
      * Хоол: 5 минут.
