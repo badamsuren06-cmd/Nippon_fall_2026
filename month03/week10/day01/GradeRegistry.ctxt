@@ -1,12 +1,10 @@
 #BlueJ class context
+#Thu Dec 10 13:48:01 ULAT 2026
 comment0.target=GradeRegistry
-comment0.text=\n\ Write\ a\ description\ of\ class\ GradeRegistry\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
-comment1.params=
+comment0.text=\r\n Write a description of class GradeRegistry here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
 comment1.target=GradeRegistry()
-comment2.params=studentId\ score
-comment2.target=void\ recordScore(java.lang.String,\ int)
-comment3.params=
-comment3.target=double\ calculateAverage()
-comment4.params=
-comment4.target=void\ printAllGrades()
+comment2.params=studentId score
+comment2.target=void recordScore(java.lang.String, int)
+comment3.target=double calculateAverage()
+comment4.target=void printAllGrades()
 numComments=5

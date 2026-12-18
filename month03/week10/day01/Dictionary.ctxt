@@ -1,14 +1,12 @@
 #BlueJ class context
+#Thu Dec 10 13:47:55 ULAT 2026
 comment0.target=Dictionary
-comment0.text=\n\ Write\ a\ description\ of\ class\ Dictionary\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
-comment1.params=
+comment0.text=\r\n Write a description of class Dictionary here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
 comment1.target=Dictionary()
 comment2.params=sentence
-comment2.target=void\ add(java.lang.String)
+comment2.target=void add(java.lang.String)
 comment3.params=word
-comment3.target=int\ countOf(java.lang.String)
-comment4.params=
-comment4.target=int\ distinctWords()
-comment5.params=
-comment5.target=int\ totalWords()
+comment3.target=int countOf(java.lang.String)
+comment4.target=int distinctWords()
+comment5.target=int totalWords()
 numComments=6

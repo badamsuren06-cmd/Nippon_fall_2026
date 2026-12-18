@@ -1,12 +1,12 @@
 #BlueJ class context
+#Thu Dec 10 13:47:59 ULAT 2026
 comment0.target=InventoryManager
-comment0.text=\n\ Write\ a\ description\ of\ class\ InventoryManager\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
-comment1.params=
+comment0.text=\r\n Write a description of class InventoryManager here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
 comment1.target=InventoryManager()
-comment2.params=itemName\ quantity
-comment2.target=void\ restockItem(java.lang.String,\ int)
-comment3.params=itemName\ quantity
-comment3.target=boolean\ sellItem(java.lang.String,\ int)
+comment2.params=itemName quantity
+comment2.target=void restockItem(java.lang.String, int)
+comment3.params=itemName quantity
+comment3.target=boolean sellItem(java.lang.String, int)
 comment4.params=itemName
-comment4.target=int\ checkStock(java.lang.String)
+comment4.target=int checkStock(java.lang.String)
 numComments=5
